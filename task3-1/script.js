@@ -16,7 +16,7 @@ function makeYellow() {
 }
 
 
-trafficLightEl.addEventListener('click', makeGYellow);
+trafficLightEl.addEventListener('click', makeYellow);
 
 
 

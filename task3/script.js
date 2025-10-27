@@ -16,7 +16,7 @@ function makeGreen() {
     
 function makeYellow() {
 
-     trafficLightE2.style.background = ('yellow');
+    trafficLightE2.style.background = ('yellow');
     trafficLightE2.removeEventListener('click', makeYellow);
     trafficLightE2.addEventListener('click', makeRed);
     trafficLightEl.style.background  = "";
