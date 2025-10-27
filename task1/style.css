@@ -1,0 +1,43 @@
+header {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 80px;
+	background-color: rgb(196, 118, 135);
+	background-size: cover ;
+} 
+
+
+h1 {
+   color: rgb(248, 238, 207);
+   font-size: 2rem;
+   font-family: 'Times New Roman', Times, serif;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+p {
+   margin-top: 8%;
+   font-size: 1.3rem;
+   align-items: center;
+   justify-content: center;
+   margin-left: 35%;
+   font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+  
+   
+}
+
+p:after { 
+    content: '';
+  display: inline-block;
+  width: 22em;
+  height: 4em;
+  background: url('https://www.reshot.com/preview-assets/icons/LH6Z2T8VPF/point-LH6Z2T8VPF.svg') no-repeat;
+background-size: contain;  
+}
+
+  
+
+
+

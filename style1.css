@@ -1,0 +1,63 @@
+
+.task {
+  margin-top: 10%;
+  margin-left: 0%;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+header {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 80px;
+	background-color: rgb(196, 118, 135);
+	background-size: cover ;
+} 
+
+
+h1 {
+	color: rgb(248, 238, 207);
+	font-size: 2rem;
+  font-family: 'Times New Roman', Times, serif;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+p {
+  margin-left: 45%;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+ul {
+  display: flex;
+  justify-content: space-evenly;
+  list-style-type: none;
+  align-items: center;
+  
+ 
+}
+
+
+li {
+	background-color: rgb(159, 219, 172);;
+	border-radius: 10px;
+	font-size: 25px;
+	line-height: 40px;
+  width: 160px;
+  height: 120px;
+  align-items: center;
+	text-align: center;
+	background-color: rgb(128, 182, 121);
+
+
+}
+
+li:after {    content: '';
+  display: inline-block;
+  width: 60em; 
+  height: 4.5em;
+  background: url('https://www.reshot.com/preview-assets/icons/26WE8K9HN4/touch-26WE8K9HN4.svg') no-repeat;
+  background-size: contain;  
+}
+
